@@ -1,0 +1,29 @@
+body  {
+      page-break-after: always;
+}
+
+
+h1  {
+      text-align: center;
+      color: #653d00;
+      background-color:#7BA8B2;
+}
+
+ul li {
+      font-size: 32px;
+      font-size: bold;
+}
+
+
+.one  {
+      background-color: #662c40;
+      color: white;
+      font-size: 28px;
+}
+
+.two  {
+      background-color: #035a04;
+      color: white;
+      font-size: 28px;
+}
+}
